@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: '';
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+li {
+    list-style-type: none;
+    font-weight: bold;
+}
